@@ -1,0 +1,17 @@
+1:"$Sreact.fragment"
+2:I[45678,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"Navbar"]
+3:I[92019,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"Hero"]
+4:I[81191,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"AuthorityStrip"]
+5:I[23377,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"FeaturedContent"]
+6:I[4547,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"ReelsShowcase"]
+7:I[4053,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"About"]
+8:I[66327,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"BrandCollaboration"]
+9:I[54380,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"SocialIntegration"]
+a:I[30984,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"SocialProof"]
+b:I[39640,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"ShopPlaceholder"]
+c:I[4014,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"BlogPlaceholder"]
+d:I[26443,["/_next/static/chunks/0dbhjjzl8qfwv.js","/_next/static/chunks/0f8b3js236h_~.js"],"Footer"]
+e:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+f:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{}],["$","main",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","div",null,{"id":"about","children":["$","$L7",null,{}]}],["$","$L8",null,{}],["$","$L9",null,{}],["$","$La",null,{}],["$","div",null,{"id":"shop","children":["$","$Lb",null,{}]}],["$","div",null,{"id":"blog","children":["$","$Lc",null,{}]}],["$","$Ld",null,{}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/0f8b3js236h_~.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"IY4SHATnkpoTwSghrTDrM"}
+10:null
